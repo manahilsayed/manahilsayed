@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Manahil 👋
+### Marketing & Market Research Analyst
 
-<!--
-**12Manahil/12Manahil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I find out what customers want, and what makes marketing work.**
 
-Here are some ideas to get you started:
+Numbers tell me *what* happened. Research tells me *why*.
+I connect the two and turn them into clear next steps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  What I focus on
+- **Market research:** audiences, competitors and trends
+- **Campaign analysis:** ad performance and KPIs
+- **Content strategy:** ideas backed by data
+
+###  Tools
+SQL • Python • Meta Ads
+
+### 🌍 Open to
+Remote and international opportunities
+
+**Let's connect:** manahilumarrr@gmail.com
